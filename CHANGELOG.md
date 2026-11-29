@@ -1,5 +1,12 @@
 # Changelog
 
+# [1.28.61] - November 29 2026
+
+## Fixed
+ - Fix spacing in information menu
+ - Fix persistent data bug
+
+
 # [1.28.60] - November 29 2026
 
 ## Added
