@@ -1,5 +1,19 @@
 # Changelog
 
+# [1.28.60] - November 29 2026
+
+## Added
+   - Ability to mute the Counter
+   - When you load a contraption that contains a buzzer, you will be asked for confirmation
+      - This is because the buzzer might play offensive audio. To clarify, buzzers are completely safe to use and will never do anything other than play audio.
+   - Mod loader list in info menu
+
+## Changed
+   - Minor Buzzer caching optimisation
+   - Special effect when energy swords are set to a very dark colour
+   - Small improvements to energy sword blade appearance
+
+
 # [1.28.59] - November 27 2026
 
 ## Changed 
