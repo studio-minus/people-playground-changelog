@@ -5,6 +5,7 @@
 ## Fixed
  - Fix spacing in information menu
  - Fix persistent data bug
+ - Fix phase link thing being far too bright
 
 
 # [1.28.60] - November 29 2026
