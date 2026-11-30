@@ -1,11 +1,22 @@
 # Changelog
 
+# [1.28.62] - November 30 2026
+
+## Changed
+   - Changed phase link glowy thing appearance
+   - Changed how charred wood looks
+
+## Fixed
+   - Fixed lighting bug where some objects would be desaturated unnaturally
+   - Fixed burnt wood charring not being pixel aligned
+   - Fixed case ejection position and direction
+
 # [1.28.61] - November 29 2026
 
 ## Fixed
- - Fix spacing in information menu
- - Fix persistent data bug
- - Fix phase link thing being far too bright
+   - Fix spacing in information menu
+   - Fix persistent data bug
+   - Fix phase link thing being far too bright
 
 
 # [1.28.60] - November 29 2026
