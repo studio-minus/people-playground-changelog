@@ -2,6 +2,9 @@
 
 # [1.28.62] - November 30 2026
 
+## Added
+   - Activation link
+
 ## Changed
    - Changed phase link glowy thing appearance
    - Changed how charred wood looks
@@ -10,6 +13,7 @@
    - Fixed lighting bug where some objects would be desaturated unnaturally
    - Fixed burnt wood charring not being pixel aligned
    - Fixed case ejection position and direction
+   - Fixed slashing bug where the object could be swallowed whole
 
 # [1.28.61] - November 29 2026
 
