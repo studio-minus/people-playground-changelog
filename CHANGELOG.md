@@ -1,5 +1,13 @@
 # Changelog
 
+# [1.28.63] - November 30 2026
+
+## Changed
+   - Changed piston behaviour so that blue signals always extend, and red signals always compress.
+
+## Fixed
+   - Fix burnable sprite issue that caused some objects to be rendering the entire atlas
+
 # [1.28.62] - November 30 2026
 
 ## Added
