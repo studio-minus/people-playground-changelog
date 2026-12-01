@@ -1,12 +1,20 @@
 # Changelog
 
-# [1.28.64] - November 30 2026
+# [1.28.64] - December 1 2026
+
+## Changed
+   - Increased buzzer audio sampling rate from 8kHz to 22050Hz
+   - Increased buzzer audio bit depth from 8 to 16
+   - Increased maximum buzzer audio time from 15s to 20s
 
 ## Fixed
    - Fix railgun trail not updating when it's broken while still visible
    - Fix sentry turret bug where it won't actually shoot anything
+   - Fix glowing orb appearing on link devices sometimes
+   - Fix some explosives causing crashing
 
 ## Removed
+   - Removed 1MB cap for buzzer audio
    - Removed piston behaviour so that blue signals always extend, and red signals always compress (too bothersome...)
 
 # [1.28.63] - November 30 2026
