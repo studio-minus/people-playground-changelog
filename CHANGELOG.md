@@ -1,5 +1,10 @@
 # Changelog
 
+# [1.28.65] - December ?? 2026
+
+## Fixed
+   - Fix "Escape" key closing the layer editor and also opening the pause menu at the same time
+
 # [1.28.64] - December 1 2026
 
 ## Changed
