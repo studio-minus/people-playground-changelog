@@ -1,5 +1,14 @@
 # Changelog
 
+# [1.28.64] - November 30 2026
+
+## Fixed
+   - Fix railgun trail not updating when it's broken while still visible
+   - Fix sentry turret bug where it won't actually shoot anything
+
+## Removed
+   - Removed piston behaviour so that blue signals always extend, and red signals always compress (too bothersome...)
+
 # [1.28.63] - November 30 2026
 
 ## Changed
