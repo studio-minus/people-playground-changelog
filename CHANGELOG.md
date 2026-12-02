@@ -1,5 +1,19 @@
 # Changelog
 
+# [1.28.66] - December ?? 2026
+
+## Changed
+   - Changed drive control UI 
+   - Crossbow will now eject syringe when activated with a blue or red signal
+   - Drive possess/release sfx
+
+## Fix
+   - Fix bus not having a driving icon
+   - Fix bug where crossbow syringe would not be accepted after being ejected in certain cases
+
+## Removed  
+   - Toybox thumbnail mipmaps
+
 # [1.28.65] - December 2 2026
 
 ## Added
