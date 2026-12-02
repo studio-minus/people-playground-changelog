@@ -10,6 +10,7 @@
 ## Fix
    - Fix bus not having a driving icon
    - Fix bug where crossbow syringe would not be accepted after being ejected in certain cases
+   - Fix hovercar driving direction
 
 ## Removed  
    - Toybox thumbnail mipmaps
