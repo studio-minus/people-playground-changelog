@@ -1,12 +1,15 @@
 # Changelog
 
-# [1.28.65] - December ?? 2026
+# [1.28.65] - December 2 2026
 
 ## Added
    - Ability to take control of vehicles and other stuff (not people)
+      - This also works with key triggers and pointers.
+      - This is quite a significant change so expect everything to be broken
 
 ## Changed
    - Made explosive radius visual a little less vibrant
+   - Increased brightness of beam repeater glass
 
 ## Fixed
    - Fix "Escape" key closing the layer editor and also opening the pause menu at the same time
