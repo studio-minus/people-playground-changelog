@@ -2,6 +2,12 @@
 
 # [1.28.65] - December ?? 2026
 
+## Added
+   - Ability to take control of vehicles and other stuff (not people)
+
+## Changed
+   - Made explosive radius visual a little less vibrant
+
 ## Fixed
    - Fix "Escape" key closing the layer editor and also opening the pause menu at the same time
 
