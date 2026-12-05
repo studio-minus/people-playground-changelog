@@ -1,13 +1,28 @@
 # Changelog
 
-# [1.28.66] - December ?? 2026
+# [1.28.67] - December ???? 2026
+
+## Added
+   - Speedometer when driving certain objects
+
+## Changed
+   - Car overhaul
+   - Shotgun shell sprite
+   - More metal bullet impact sound variants
+   - Made the tank like 3x heavier
+
+## Fixed
+   - Fix bullet casings being ejected reversed when object is flipped
+   - Fix km/s where it should be km/h
+
+# [1.28.66] - December 3 2026
 
 ## Changed
    - Changed drive control UI 
    - Crossbow will now eject syringe when activated with a blue or red signal
    - Drive possess/release sfx
 
-## Fix
+## Fixed
    - Fix bus not having a driving icon
    - Fix bug where crossbow syringe would not be accepted after being ejected in certain cases
    - Fix hovercar driving direction
