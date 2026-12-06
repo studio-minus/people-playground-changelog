@@ -4,6 +4,7 @@
 
 ## Added
    - Speedometer when driving certain objects
+   - Ability to "drive" a speedometer so that its speed is visible in the UI
 
 ## Changed
    - Car overhaul
