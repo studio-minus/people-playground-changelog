@@ -5,12 +5,15 @@
 ## Added
    - Speedometer when driving certain objects
    - Ability to "drive" a speedometer so that its speed is visible in the UI
+   - Tire skid particle effects
 
 ## Changed
    - Car overhaul
    - Shotgun shell sprite
    - More metal bullet impact sound variants
    - Made the tank like 3x heavier
+   - Tire skid noise
+   - Pulse drum sprite
 
 ## Fixed
    - Fix bullet casings being ejected reversed when object is flipped
