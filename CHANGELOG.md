@@ -1,6 +1,6 @@
 # Changelog
 
-# [1.28.67] - December ???? 2026
+# [1.28.67] - December 9 2026
 
 ## Added
    - Speedometer when driving certain objects
@@ -14,10 +14,12 @@
    - Made the tank like 3x heavier
    - Tire skid noise
    - Pulse drum sprite
+   - Rolling and sliding sounds are now separate
 
 ## Fixed
    - Fix bullet casings being ejected reversed when object is flipped
    - Fix km/s where it should be km/h
+   - Fix physics object sliding sound not playing when it should
 
 # [1.28.66] - December 3 2026
 
