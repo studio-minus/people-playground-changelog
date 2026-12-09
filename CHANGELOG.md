@@ -1,5 +1,17 @@
 # Changelog
 
+# [1.28.68] - December 10 2026
+
+## Added
+   - Signal Light
+
+## Changed
+   - Inner car door texture
+
+## Fixed
+   - Fix Propeller and Pulse Drum ordering being wrong
+   - Fix "Missing member" exception when breaking car
+
 # [1.28.67] - December 9 2026
 
 ## Added
