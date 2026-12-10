@@ -12,6 +12,9 @@
    - Fix Particle Projector invisibility visibility in detail mode
    - Fix nested car rear colliders
 
+## Removed
+   - Old car
+
 # [1.28.68] - December 9 2026
 
 ## Added
