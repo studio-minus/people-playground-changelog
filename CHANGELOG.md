@@ -1,5 +1,15 @@
 # Changelog
 
+# [1.28.70] - December 10 2026
+
+## Changed
+   - Replaced fixed tooltip position with hovering tooltip
+   - Increased readability of driving UI
+   - Lowered vibrancy and opacity of red wire hover overlay
+   - Removed yellow version mismatch warning for contraptions if the version difference isn't great enough
+   - Slight change to how wires keep track of their distance
+      - In the hopes of fixing a bug I can't seem to reproduce (??)
+
 # [1.28.69] - December 10 2026
 
 ## Added
