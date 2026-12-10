@@ -1,11 +1,21 @@
 # Changelog
 
+# [1.28.71] - December 10 2026
+
+## Added
+   - "Mute" option to more objects
+   - "Tooltip delay" setting
+
+## Fixed
+   - Fix lingering tooltip
+
 # [1.28.70] - December 10 2026
 
 ## Changed
    - Replaced fixed tooltip position with hovering tooltip
    - Increased readability of driving UI
    - Lowered vibrancy and opacity of red wire hover overlay
+   - Updated Car thumbnail in toybox
    - Removed yellow version mismatch warning for contraptions if the version difference isn't great enough
    - Slight change to how wires keep track of their distance
       - In the hopes of fixing a bug I can't seem to reproduce (??)
