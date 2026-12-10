@@ -1,5 +1,18 @@
 # Changelog
 
+# [1.28.72] - December 10 2026
+
+## Added
+   - "Mute" option to more objects
+   - "Human made" disclaimer 😡
+
+## Changed
+   - Limb health bars scale with camera zoom
+   - Buzzers are vulnerable to high temperature
+
+## Fixed
+   - Fix driving UI speed being shown when it shouldn't
+
 # [1.28.71] - December 10 2026
 
 ## Added
