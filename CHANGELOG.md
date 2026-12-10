@@ -1,5 +1,17 @@
 # Changelog
 
+# [1.28.69] - December 10 2026
+
+## Added
+   - "Mute" option to various objects
+
+## Changed
+   - Car windshield fragility
+
+## Fixed
+   - Fix Particle Projector invisibility visibility in detail mode
+   - Fix nested car rear colliders
+
 # [1.28.68] - December 9 2026
 
 ## Added
