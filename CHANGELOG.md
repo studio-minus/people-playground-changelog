@@ -1,5 +1,14 @@
 # Changelog
 
+# [1.28.74] - December 11 2026
+
+## Added
+   - Subtle car paint shader
+
+## Fixed
+   - Fix car suspension being off-centre
+   - Another tooltip linger fix
+
 # [1.28.73] - December 11 2026
 
 ## Added
