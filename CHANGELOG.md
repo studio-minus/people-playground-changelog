@@ -1,5 +1,16 @@
 # Changelog
 
+# [1.28.73] - December 11 2026
+
+## Added
+   - More variants for the car
+
+## Changed
+   - Signal lights are vulnerable to high temperature
+
+## Fixed
+   - Tooltip showing the wrong text sometimes
+
 # [1.28.72] - December 10 2026
 
 ## Added
