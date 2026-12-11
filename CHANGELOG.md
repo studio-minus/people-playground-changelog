@@ -1,5 +1,10 @@
 # Changelog
 
+# [1.28.75] - December 11 2026
+
+## Fixed
+   - Fix overly desaturated car paint 
+
 # [1.28.74] - December 11 2026
 
 ## Added
