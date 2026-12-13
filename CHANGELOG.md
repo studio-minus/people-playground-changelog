@@ -2,10 +2,18 @@
 
 # [1.28.77] - December 13 2026
 
+## Changed
+   - Toybox item order (thank you quickness!)
+   - Made tooltips stick to certain fixed positions to avoid overlap
+
 ## Fixed
    - Fix physics gun effects lingering when broken
    - Fix blaster muzzle flash getting mangled when flipping
    - Fix car not being saved properly
+   - Fix beam rifle not hitting things right in front of it
+
+## Removed
+   - Pause menu button tooltips
 
 # [1.28.76] - December 13 2026
 
