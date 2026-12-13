@@ -1,5 +1,22 @@
 # Changelog
 
+# [1.28.76] - December 13 2026
+
+## Added
+   - Metal semicircle
+
+## Changed
+   - New sprite and sounds for physics gun
+   - New sprite, sounds, and effects for ion cannon
+   - New sprite for beam rifle
+   - New sprite for blaster and machine blaster
+   - Tightened car suspension
+
+## Fixed
+   - Fix car reverse gear
+   - Fix foggy signal light when disabling collision
+   - Fix beam rifle rendering bug when copy-paste it after breaking it
+
 # [1.28.75] - December 11 2026
 
 ## Fixed
