@@ -1,6 +1,12 @@
 # Changelog
 
-# [1.28.77] - December 13 2026
+# [1.28.78] - December 14 2026
+
+## Fixed
+   - Fixed car wheels breaking too easily
+   - Fixed ordering of METAL SEMI CIRCLE :)
+
+# [1.28.77] - December 14 2026
 
 ## Changed
    - Toybox item order (thank you quickness!)
