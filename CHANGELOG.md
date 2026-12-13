@@ -1,5 +1,12 @@
 # Changelog
 
+# [1.28.77] - December 13 2026
+
+## Fixed
+   - Fix physics gun effects lingering when broken
+   - Fix blaster muzzle flash getting mangled when flipping
+   - Fix car not being saved properly
+
 # [1.28.76] - December 13 2026
 
 ## Added
