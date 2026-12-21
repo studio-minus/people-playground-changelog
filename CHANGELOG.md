@@ -1,5 +1,21 @@
 # Changelog
 
+# [1.28.79] - December 21 2026
+
+## Added
+   - Pine tree
+      - It looks like shit ⚠️
+
+## Changed
+   - Increased bicycle driving speed
+   - When driven, some vehicles now tilt slightly in the driving direction
+   - Small visual change to snow
+   - Leaves turn white when it's snowing or when it's cold
+
+## Fixed
+   - Fix broken machinery not being unique (again)
+   - Fix main menu bug where time stops flowing
+
 # [1.28.78] - December 14 2026
 
 ## Fixed
