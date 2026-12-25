@@ -4,6 +4,7 @@
 
 ## Added
    - [Fireproofing Syringe](https://discord.com/channels/779898133064056862/1585385034318352434)
+   - Gatling Sentry
 
 ## Fixed
    - When flipping a human, their held object will be flipped too
