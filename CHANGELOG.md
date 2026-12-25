@@ -1,10 +1,14 @@
-# Changelog
+ # Changelog
 
 # [1.28.80] - December 25 2026
 
 ## Added
    - [Fireproofing Syringe](https://discord.com/channels/779898133064056862/1585385034318352434)
    - Gatling Sentry
+
+## Changed
+   - Slightly less bullet speed decay over distance
+   - Pine tree strength
 
 ## Fixed
    - When flipping a human, their held object will be flipped too
