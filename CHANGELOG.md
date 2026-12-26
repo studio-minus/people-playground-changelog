@@ -1,5 +1,14 @@
  # Changelog
 
+# [1.28.81] - December 26 2026
+
+## Changed
+   - Decomposing tissue can [decompose even further](https://discord.com/channels/779898133064056862/1586098432009969795)
+   - Gatling Sentry is destructible just like other machines
+
+## Fixed
+   - Fix Gatling Sentry neck limits when flipped
+
 # [1.28.80] - December 25 2026
 
 ## Added
