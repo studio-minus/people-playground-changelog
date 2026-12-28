@@ -1,5 +1,11 @@
  # Changelog
 
+# [1.28.83] - December 28 2026
+
+## Fixed
+   - Fix molotovs sometimes setting fire to things that should never be able to burn
+   - Fix molotovs burning underwater
+
 # [1.28.82] - December 28 2026
 
 ## Added
