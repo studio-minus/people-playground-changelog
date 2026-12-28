@@ -1,5 +1,15 @@
  # Changelog
 
+# [1.28.82] - December 28 2026
+
+## Added
+   - Molotov Cocktail
+
+## Changed
+   - Slightly increased volume variation for metal bullet impact sounds
+   - Made fireproofing syringe effect permanent
+   - Changed colour of petrol
+
 # [1.28.81] - December 26 2026
 
 ## Changed
